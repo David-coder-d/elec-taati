@@ -126,3 +126,25 @@ html,body{background:#070d18!important;color:#9bb9dc!important}
 /* Keep the four supplied animated GIFs unobstructed. */
 .service-media.gif-media::after{display:none!important}
 .service-media.gif-media img{position:relative;z-index:1;object-fit:contain!important;object-position:center!important;filter:none!important;opacity:1!important}
+
+
+/* Animated navy/electric-blue illustration for Pièces & accessoires */
+.accessory-visual{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 75%,#123b70 0%,#07172d 48%,#030914 100%)!important;isolation:isolate}
+.accessory-visual:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 28%,#168bff22 48%,transparent 68%);transform:translateX(-110%);animation:accessorySweep 5s ease-in-out infinite;z-index:5;pointer-events:none}
+.accessory-orbit{position:absolute;width:72%;height:42%;left:14%;bottom:8%;border:2px solid #168cff99;border-radius:50%;box-shadow:0 0 12px #087cff88,inset 0 0 12px #087cff55;transform:rotate(-12deg);animation:accessoryOrbit 5s ease-in-out infinite}
+.accessory-case{position:absolute;width:26%;height:66%;left:18%;top:13%;border:2px solid #78baff;border-radius:15px;background:linear-gradient(145deg,#244b7b99,#07162ddd);transform:rotate(-13deg);box-shadow:0 0 14px #168cff66}
+.accessory-case-back{left:24%;top:18%;transform:rotate(-7deg);border-color:#3e8fe0;background:linear-gradient(145deg,#173e70,#071326)}
+.accessory-phone{position:absolute;width:25%;height:72%;left:39%;top:10%;border:2px solid #7dbbff;border-radius:13px;background:linear-gradient(155deg,#193c70,#050d1c 72%);box-shadow:0 0 20px #087cff88,0 0 3px #a4d5ff;transform:rotate(3deg);z-index:2}
+.accessory-screen{position:absolute;inset:5px;border-radius:9px;background:linear-gradient(145deg,#07152d 8%,#075acb 48%,#07152d 78%,#168bff);overflow:hidden}
+.accessory-screen:after{content:"";position:absolute;inset:-30% 35%;background:#a5d5ff55;filter:blur(10px);transform:rotate(24deg);animation:accessoryShine 3.8s ease-in-out infinite}
+.accessory-camera{position:absolute;top:8px;left:8px;width:22px;height:7px;border-radius:8px;background:#020713;border:1px solid #356ba9;z-index:3}
+.accessory-glass{position:absolute;width:23%;height:67%;right:13%;top:14%;border:1px solid #9bd5ff;border-radius:10px;background:linear-gradient(125deg,#b7e5ff22,#1478d522 55%,#8bcaff11);box-shadow:0 0 12px #168cff66;transform:rotate(12deg);z-index:3}
+.accessory-band{position:absolute;width:13%;height:30%;right:8%;bottom:7%;border:5px solid #326da9;border-radius:18px;background:transparent;transform:rotate(18deg);box-shadow:0 0 10px #087cff66}
+.accessory-spark{position:absolute;width:5px;height:5px;border-radius:50%;background:#9bd8ff;box-shadow:0 0 10px 3px #168cff;z-index:4;animation:accessoryPulse 2s ease-in-out infinite}
+.accessory-spark-one{left:13%;top:22%}.accessory-spark-two{right:18%;top:27%;animation-delay:1s}
+.accessory-visual .media-glow{z-index:1}
+@keyframes accessorySweep{0%,15%{transform:translateX(-110%)}65%,100%{transform:translateX(110%)}}
+@keyframes accessoryOrbit{0%,100%{transform:rotate(-12deg) scale(.96);opacity:.65}50%{transform:rotate(5deg) scale(1.04);opacity:1}}
+@keyframes accessoryShine{0%,100%{transform:translateX(-35%) rotate(24deg);opacity:.25}50%{transform:translateX(35%) rotate(24deg);opacity:.8}}
+@keyframes accessoryPulse{0%,100%{opacity:.35;transform:scale(.7)}50%{opacity:1;transform:scale(1.35)}}
+@media(prefers-reduced-motion:reduce){.accessory-visual *{animation:none!important}}
