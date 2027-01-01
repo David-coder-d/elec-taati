@@ -121,3 +121,8 @@ html,body{background:#070d18!important;color:#9bb9dc!important}
   filter:none!important;opacity:1!important;
   image-rendering:auto!important;
 }
+
+
+/* Keep the four supplied animated GIFs unobstructed. */
+.service-media.gif-media::after{display:none!important}
+.service-media.gif-media img{position:relative;z-index:1;object-fit:contain!important;object-position:center!important;filter:none!important;opacity:1!important}
