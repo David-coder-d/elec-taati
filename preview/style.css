@@ -111,3 +111,13 @@ html,body{background:#070d18!important;color:#9bb9dc!important}
 
 /* User-supplied service GIFs: natural image treatment, dark framing */
 .service-media img{filter:brightness(.76) contrast(1.08) saturate(.88)!important;opacity:.96!important;object-fit:cover}
+
+
+/* Preserve the supplied GIFs: no tint, dimming, or crop */
+.service-media{height:180px!important;background:#06101e!important}
+.service-media img{
+  display:block!important;width:100%!important;height:100%!important;
+  object-fit:contain!important;object-position:center!important;
+  filter:none!important;opacity:1!important;
+  image-rendering:auto!important;
+}
