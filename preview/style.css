@@ -100,3 +100,10 @@ html,body{background:#070d18!important;color:#9bb9dc!important}
 .service-card h3{margin-top:0}
 @media(max-width:780px){.service-card{min-height:340px!important}.service-media{height:150px}}
 @media(max-width:480px){.service-card{min-height:325px!important}.service-media{height:145px}}
+
+
+/* GIPHY embeds: animated repair visuals, cropped to the dark-blue service tiles */
+.service-media iframe{display:block;width:100%;height:100%;border:0;position:relative;z-index:0;background:#06101e;filter:saturate(.82) contrast(1.08);opacity:.94}
+.service-media{isolation:isolate}
+.service-media:after{z-index:1}
+.service-media .media-glow{z-index:2;pointer-events:none}
