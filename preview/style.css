@@ -73,7 +73,7 @@ html,body{background:#070d18!important;color:#c5dcf8!important}
 .service-card p{color:#a9c5e8!important}
 
 
-/* FINAL PALETTE LOCK: no white or light surfaces */
+/* FINAL PALETTE LOCK: dark navy and blue-silver surfaces only */
 :root{--ink:#c5dcf8;--paper:#0a1627;--silver:#9bb9dc;color-scheme:dark}
 html,body{background:#070d18!important;color:#9bb9dc!important}
 .site-header,.desktop-nav,.desktop-nav.open,.hero,.trust-strip,.services-section,.method-section,.about-section,.contact-section,.footer{background-color:#08111f!important;color:#9bb9dc!important}
