@@ -107,3 +107,7 @@ html,body{background:#070d18!important;color:#9bb9dc!important}
 .service-media{isolation:isolate}
 .service-media:after{z-index:1}
 .service-media .media-glow{z-index:2;pointer-events:none}
+
+
+/* User-supplied service GIFs: natural image treatment, dark framing */
+.service-media img{filter:brightness(.76) contrast(1.08) saturate(.88)!important;opacity:.96!important;object-fit:cover}
