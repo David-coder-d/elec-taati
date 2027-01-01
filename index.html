@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1220">
+  <meta name="theme-color" content="#080b12">
   <meta name="description" content="ÉLEC TAATI — réparation électronique spécialisée, smartphones, ordinateurs, cartes mères et assistance informatique.">
   <title>ÉLEC TAATI — La technologie entre de bonnes mains</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -24,9 +24,11 @@
       <a class="nav-cta" href="#contact" data-i18n="navContact">Demander un diagnostic</a>
     </nav>
     <div class="lang-switch" aria-label="Choisir la langue">
-      <button data-lang="fr" class="active">FR</button><button data-lang="en">EN</button><button data-lang="fa">FA</button>
+      <button type="button" data-lang="fr" class="active">FR</button>
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="fa">FA</button>
     </div>
-    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
   </header>
 
   <main>
@@ -42,13 +44,14 @@
         </div>
         <div class="hero-note"><span class="note-icon">⌁</span><span data-i18n="heroNote">Basé à Belley · Appareils envoyés par colis</span></div>
       </div>
-      <div class="hero-visual" aria-hidden="true">
-        <div class="visual-grid"></div>
-        <div class="chip chip-main"><div class="chip-core"><span>ET</span></div><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="hero-visual">
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=88" alt="Carte électronique et circuits imprimés en gros plan">
+        <div class="photo-shade"></div>
+        <div class="hero-photo-frame"></div>
         <div class="float-tag tag-top"><span class="tag-dot"></span> ELECTRONICS REPAIR</div>
         <div class="float-tag tag-bottom"><span>✳</span> PRECISION & CARE</div>
         <div class="visual-caption">01 / DIAGNOSTIC — REPAIR — RESTORE</div>
+        <div class="hero-photo-caption"><span>ET</span><div><b>Component-level expertise</b><small>TECHNICAL CARE · BELLEY, FRANCE</small></div></div>
       </div>
       <div class="hero-bottom"><span>ÉLEC TAATI</span><span>LA TECHNOLOGIE ENTRE DE BONNES MAINS</span><span>01 — 03</span></div>
     </section>
@@ -62,23 +65,81 @@
 
     <section class="section services-section" id="services">
       <div class="section-heading">
-        <div><div class="section-kicker" data-i18n="servicesKicker">CE QUE NOUS RÉPARONS</div><h2 data-i18n="servicesTitle">La bonne expertise<br><em>pour chaque appareil.</em></h2></div>
+        <div>
+          <div class="section-kicker" data-i18n="servicesKicker">CE QUE NOUS RÉPARONS</div>
+          <h2 data-i18n="servicesTitle">La bonne expertise<br><em>pour chaque appareil.</em></h2>
+        </div>
         <p data-i18n="servicesIntro">Du dépannage courant aux interventions électroniques plus poussées, chaque demande commence par l'écoute et le diagnostic.</p>
       </div>
       <div class="service-grid">
-        <article class="service-card featured"><div class="service-number">01</div><div class="service-icon">▦</div><h3 data-i18n="s1Title">Cartes mères & circuits</h3><p data-i18n="s1Text">Diagnostic de cartes électroniques, recherche de panne et réparation de composants lorsque cela est possible.</p><span class="service-arrow">↗</span><div class="card-line"></div></article>
-        <article class="service-card"><div class="service-number">02</div><div class="service-icon">▣</div><h3 data-i18n="s2Title">Smartphones & tablettes</h3><p data-i18n="s2Text">Prise en charge des pannes matérielles et électroniques sur téléphones et tablettes.</p><span class="service-arrow">↗</span><div class="card-line"></div></article>
-        <article class="service-card"><div class="service-number">03</div><div class="service-icon">⌘</div><h3 data-i18n="s3Title">Ordinateurs & portables</h3><p data-i18n="s3Text">Dépannage informatique, diagnostic matériel et assistance pour ordinateurs fixes et portables.</p><span class="service-arrow">↗</span><div class="card-line"></div></article>
-        <article class="service-card"><div class="service-number">04</div><div class="service-icon">◉</div><h3 data-i18n="s4Title">Montres & appareils connectés</h3><p data-i18n="s4Text">Évaluation des dysfonctionnements sur montres électroniques et autres appareils connectés.</p><span class="service-arrow">↗</span><div class="card-line"></div></article>
-        <article class="service-card"><div class="service-number">05</div><div class="service-icon">⌁</div><h3 data-i18n="s5Title">Assistance informatique</h3><p data-i18n="s5Text">Aide technique, configuration, résolution de problèmes et accompagnement informatique.</p><span class="service-arrow">↗</span><div class="card-line"></div></article>
-        <article class="service-card"><div class="service-number">06</div><div class="service-icon">⌂</div><h3 data-i18n="s7Title">Électroménager</h3><p data-i18n="s7Text">Diagnostic et dépannage de petits et grands appareils électroménagers, selon le type de panne et la faisabilité.</p><span class="service-arrow">↗</span><div class="card-line"></div></article>
-        <article class="service-card"><div class="service-number">07</div><div class="service-icon">＋</div><h3 data-i18n="s6Title">Pièces & accessoires</h3><p data-i18n="s6Text">Recherche et vente de pièces détachées et accessoires adaptés à votre équipement.</p><span class="service-arrow">↗</span><div class="card-line"></div></article>
+        <article class="service-card featured">
+          <div class="service-number">01</div>
+          <div class="service-icon">▦</div>
+          <h3 data-i18n="s1Title">Cartes mères & circuits</h3>
+          <p data-i18n="s1Text">Diagnostic de cartes électroniques, recherche de panne et réparation de composants lorsque cela est possible.</p>
+          <a class="service-arrow" href="#contact" aria-label="Demander un diagnostic">↗</a>
+          <div class="card-line"></div>
+        </article>
+        <article class="service-card">
+          <div class="service-number">02</div>
+          <div class="service-icon">▣</div>
+          <h3 data-i18n="s2Title">Smartphones & tablettes</h3>
+          <p data-i18n="s2Text">Prise en charge des pannes matérielles et électroniques sur téléphones et tablettes.</p>
+          <a class="service-arrow" href="#contact" aria-label="Demander un diagnostic">↗</a>
+          <div class="card-line"></div>
+        </article>
+        <article class="service-card">
+          <div class="service-number">03</div>
+          <div class="service-icon">⌘</div>
+          <h3 data-i18n="s3Title">Ordinateurs & portables</h3>
+          <p data-i18n="s3Text">Dépannage informatique, diagnostic matériel et assistance pour ordinateurs fixes et portables.</p>
+          <a class="service-arrow" href="#contact" aria-label="Demander un diagnostic">↗</a>
+          <div class="card-line"></div>
+        </article>
+        <article class="service-card">
+          <div class="service-number">04</div>
+          <div class="service-icon">◉</div>
+          <h3 data-i18n="s4Title">Montres & appareils connectés</h3>
+          <p data-i18n="s4Text">Évaluation des dysfonctionnements sur montres électroniques et autres appareils connectés.</p>
+          <a class="service-arrow" href="#contact" aria-label="Demander un diagnostic">↗</a>
+          <div class="card-line"></div>
+        </article>
+        <article class="service-card">
+          <div class="service-number">05</div>
+          <div class="service-icon">⌁</div>
+          <h3 data-i18n="s5Title">Assistance informatique</h3>
+          <p data-i18n="s5Text">Aide technique, configuration, résolution de problèmes et accompagnement informatique.</p>
+          <a class="service-arrow" href="#contact" aria-label="Demander un diagnostic">↗</a>
+          <div class="card-line"></div>
+        </article>
+        <article class="service-card">
+          <div class="service-number">06</div>
+          <div class="service-icon">⌂</div>
+          <h3 data-i18n="s7Title">Électroménager</h3>
+          <p data-i18n="s7Text">Diagnostic et dépannage de petits et grands appareils électroménagers, selon le type de panne et la faisabilité.</p>
+          <a class="service-arrow" href="#contact" aria-label="Demander un diagnostic">↗</a>
+          <div class="card-line"></div>
+        </article>
+        <article class="service-card service-card--wide">
+          <div class="service-number">07</div>
+          <div class="service-icon">＋</div>
+          <h3 data-i18n="s6Title">Pièces & accessoires</h3>
+          <p data-i18n="s6Text">Recherche et vente de pièces détachées et accessoires adaptés à votre équipement.</p>
+          <a class="service-arrow" href="#contact" aria-label="Demander un diagnostic">↗</a>
+          <div class="card-line"></div>
+        </article>
       </div>
       <p class="service-disclaimer" data-i18n="serviceDisclaimer">Chaque réparation dépend du modèle, de l'état de l'appareil, de la disponibilité des pièces et du résultat du diagnostic.</p>
     </section>
 
     <section class="method-section" id="methode">
-      <div class="method-side"><div class="section-kicker" data-i18n="methodKicker">SIMPLE & TRANSPARENT</div><h2 data-i18n="methodTitle">Votre appareil.<br><em>Notre attention.</em></h2><p data-i18n="methodIntro">Vous pouvez nous faire parvenir votre appareil par colis. Nous échangeons avec vous avant toute intervention.</p><a class="text-link" href="#contact"><span data-i18n="methodLink">Démarrer une demande</span> ↗</a><div class="method-stamp">ÉT<br><small>CARE IN<br>EVERY DETAIL</small></div></div>
+      <div class="method-side">
+        <div class="section-kicker" data-i18n="methodKicker">SIMPLE & TRANSPARENT</div>
+        <h2 data-i18n="methodTitle">Votre appareil.<br><em>Notre attention.</em></h2>
+        <p data-i18n="methodIntro">Vous pouvez nous faire parvenir votre appareil par colis. Nous échangeons avec vous avant toute intervention.</p>
+        <a class="text-link" href="#contact"><span data-i18n="methodLink">Démarrer une demande</span> ↗</a>
+        <div class="method-stamp">ÉT<br><small>CARE IN<br>EVERY DETAIL</small></div>
+      </div>
       <div class="steps">
         <div class="step"><span class="step-no">01</span><div><h3 data-i18n="step1Title">Décrivez le problème</h3><p data-i18n="step1Text">Indiquez le type d'appareil, son modèle et les symptômes observés.</p></div><span class="step-mark">↗</span></div>
         <div class="step"><span class="step-no">02</span><div><h3 data-i18n="step2Title">Envoyez votre appareil</h3><p data-i18n="step2Text">Après un premier échange, les modalités d'envoi par colis sont convenues.</p></div><span class="step-mark">↗</span></div>
@@ -88,17 +149,44 @@
     </section>
 
     <section class="about-section" id="apropos">
-      <div class="about-art"><div class="about-ring"></div><div class="about-monogram">ET<span>.</span></div><div class="about-label">ELECTRONIC<br>CRAFT & CARE</div></div>
-      <div class="about-copy"><div class="section-kicker" data-i18n="aboutKicker">L'ESPRIT ÉLEC TAATI</div><h2 data-i18n="aboutTitle">La précision<br>au cœur du geste.</h2><p data-i18n="aboutText">ÉLEC TAATI place le diagnostic et le soin technique au centre de chaque intervention. Notre priorité : comprendre la panne, vous expliquer les possibilités et rechercher une solution adaptée à votre appareil.</p><div class="signature"><span class="signature-line"></span><span>Masoud TAATI</span><small data-i18n="founder">Fondateur · ÉLEC TAATI</small></div></div>
+      <div class="about-art">
+        <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1000&q=85" alt="Technicien réalisant une intervention électronique">
+        <div class="about-image-shade"></div>
+        <div class="about-ring"></div>
+        <div class="about-monogram">ET<span>.</span></div>
+        <div class="about-label">ELECTRONIC<br>CRAFT & CARE</div>
+      </div>
+      <div class="about-copy">
+        <div class="section-kicker" data-i18n="aboutKicker">L'ESPRIT ÉLEC TAATI</div>
+        <h2 data-i18n="aboutTitle">La précision<br>au cœur du geste.</h2>
+        <p data-i18n="aboutText">ÉLEC TAATI place le diagnostic et le soin technique au centre de chaque intervention. Notre priorité : comprendre la panne, vous expliquer les possibilités et rechercher une solution adaptée à votre appareil.</p>
+        <div class="signature"><span class="signature-line"></span><span>Masoud TAATI</span><small data-i18n="founder">Fondateur · ÉLEC TAATI</small></div>
+      </div>
     </section>
 
     <section class="contact-section" id="contact">
-      <div class="contact-copy"><div class="section-kicker" data-i18n="contactKicker">PARLONS DE VOTRE APPAREIL</div><h2 data-i18n="contactTitle">Une panne à<br><em>résoudre ?</em></h2><p data-i18n="contactText">Présentez-nous votre appareil et le problème rencontré. Nous pourrons échanger sur les prochaines étapes.</p><div class="contact-location"><span>⌖</span><div><b data-i18n="locationLabel">Zone d'activité</b><small>Belley, France · Prise en charge par envoi postal</small></div></div></div>
+      <div class="contact-copy">
+        <div class="section-kicker" data-i18n="contactKicker">PARLONS DE VOTRE APPAREIL</div>
+        <h2 data-i18n="contactTitle">Une panne à<br><em>résoudre ?</em></h2>
+        <p data-i18n="contactText">Présentez-nous votre appareil et le problème rencontré. Nous pourrons échanger sur les prochaines étapes.</p>
+        <div class="contact-location"><span>⌖</span><div><b data-i18n="locationLabel">Zone d'activité</b><small>Belley, France · Prise en charge par envoi postal</small></div></div>
+      </div>
       <form class="contact-form" id="requestForm">
         <div class="form-heading"><span data-i18n="formTitle">Décrivez votre besoin</span><span>↘</span></div>
         <label><span data-i18n="nameLabel">Votre nom</span><input name="name" required placeholder=" "></label>
         <label><span data-i18n="emailLabel">Votre e-mail</span><input name="email" type="email" required placeholder=" "></label>
-        <label><span data-i18n="deviceLabel">Type d'appareil</span><select name="device" required><option value="" data-i18n="choose">Choisir un appareil</option><option>Smartphone / tablette</option><option>Ordinateur</option><option>Carte électronique</option><option>Montre connectée</option><option data-i18n="s7Title">Électroménager</option><option data-i18n="other">Autre</option></select></label>
+        <label>
+          <span data-i18n="deviceLabel">Type d'appareil</span>
+          <select name="device" required>
+            <option value="" data-i18n="choose">Choisir un appareil</option>
+            <option value="Smartphone / tablette" data-i18n="optPhone">Smartphone / tablette</option>
+            <option value="Ordinateur" data-i18n="optComputer">Ordinateur</option>
+            <option value="Carte électronique" data-i18n="optBoard">Carte électronique</option>
+            <option value="Montre connectée" data-i18n="optWatch">Montre connectée</option>
+            <option value="Électroménager" data-i18n="s7Title">Électroménager</option>
+            <option value="Autre" data-i18n="other">Autre</option>
+          </select>
+        </label>
         <label><span data-i18n="problemLabel">Description du problème</span><textarea name="problem" rows="3" required></textarea></label>
         <button class="button button-primary submit-button" type="submit"><span data-i18n="sendButton">Préparer ma demande</span><span>↗</span></button>
         <p class="form-note" data-i18n="formNote">Formulaire de démonstration : aucun message n'est envoyé ni enregistré pour le moment.</p>
@@ -107,7 +195,11 @@
     </section>
   </main>
 
-  <footer class="footer"><a class="brand footer-brand" href="#accueil"><span class="brand-mark"><img src="assets/et-monogram.png" alt="Logo ET"></span><span class="brand-name">ÉLEC <b>TAATI</b><small>RÉPARATION ÉLECTRONIQUE</small></span></a><p data-i18n="footerLine">La technologie entre de bonnes mains.</p><span class="copyright">© 2027 ÉLEC TAATI · BELLEY, FRANCE</span></footer>
+  <footer class="footer">
+    <a class="brand footer-brand" href="#accueil"><span class="brand-mark"><img src="assets/et-monogram.png" alt="Logo ET"></span><span class="brand-name">ÉLEC <b>TAATI</b><small>RÉPARATION ÉLECTRONIQUE</small></span></a>
+    <p data-i18n="footerLine">La technologie entre de bonnes mains.</p>
+    <span class="copyright">© 2027 ÉLEC TAATI · BELLEY, FRANCE</span>
+  </footer>
   <script src="script.js"></script>
 </body>
 </html>
