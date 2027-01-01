@@ -93,7 +93,7 @@ html,body{background:#070d18!important;color:#9bb9dc!important}
 .service-card{min-height:365px!important;padding-top:20px!important}
 .service-media{height:142px;position:relative;overflow:hidden;border-radius:6px;margin:0 0 22px;background:#06101e;border:1px solid #24558a;box-shadow:inset 0 0 28px #06101e}
 .service-media img{display:block;width:100%;height:100%;object-fit:cover;filter:brightness(.58) contrast(1.2) saturate(.78) hue-rotate(165deg);opacity:.9}
-.service-media:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#06101e88,#0b234533 55%,#06101e88),linear-gradient(0deg,#071326bb,transparent 55%);pointer-events:none}
+.service-media:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#06101e33,#0b234511 55%,#06101e33),linear-gradient(0deg,#07132666,transparent 55%);pointer-events:none}
 .service-media .media-glow{position:absolute;inset:auto 12% -25px;height:40px;background:#1677ff55;filter:blur(24px);border-radius:50%}
 .service-card .service-icon{display:none!important}
 .service-card .service-number{z-index:2}
